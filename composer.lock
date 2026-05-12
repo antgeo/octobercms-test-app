@@ -1,0 +1,402 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "6fbc71aced93c1a015ccb85495222d15",
+    "packages": [
+        {
+            "name": "composer/installers",
+            "version": "v1.12.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/composer/installers.git",
+                "reference": "d20a64ed3c94748397ff5973488761b22f6d3f19"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/composer/installers/zipball/d20a64ed3c94748397ff5973488761b22f6d3f19",
+                "reference": "d20a64ed3c94748397ff5973488761b22f6d3f19",
+                "shasum": ""
+            },
+            "require": {
+                "composer-plugin-api": "^1.0 || ^2.0"
+            },
+            "replace": {
+                "roundcube/plugin-installer": "*",
+                "shama/baton": "*"
+            },
+            "require-dev": {
+                "composer/composer": "1.6.* || ^2.0",
+                "composer/semver": "^1 || ^3",
+                "phpstan/phpstan": "^0.12.55",
+                "phpstan/phpstan-phpunit": "^0.12.16",
+                "symfony/phpunit-bridge": "^4.2 || ^5",
+                "symfony/process": "^2.3"
+            },
+            "type": "composer-plugin",
+            "extra": {
+                "class": "Composer\\Installers\\Plugin",
+                "branch-alias": {
+                    "dev-main": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Composer\\Installers\\": "src/Composer/Installers"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Kyle Robinson Young",
+                    "email": "kyle@dontkry.com",
+                    "homepage": "https://github.com/shama"
+                }
+            ],
+            "description": "A multi-framework Composer library installer",
+            "homepage": "https://composer.github.io/installers/",
+            "keywords": [
+                "Craft",
+                "Dolibarr",
+                "Eliasis",
+                "Hurad",
+                "ImageCMS",
+                "Kanboard",
+                "Lan Management System",
+                "MODX Evo",
+                "MantisBT",
+                "Mautic",
+                "Maya",
+                "OXID",
+                "Plentymarkets",
+                "Porto",
+                "RadPHP",
+                "SMF",
+                "Starbug",
+                "Thelia",
+                "Whmcs",
+                "WolfCMS",
+                "agl",
+                "aimeos",
+                "annotatecms",
+                "attogram",
+                "bitrix",
+                "cakephp",
+                "chef",
+                "cockpit",
+                "codeigniter",
+                "concrete5",
+                "croogo",
+                "dokuwiki",
+                "drupal",
+                "eZ Platform",
+                "elgg",
+                "expressionengine",
+                "fuelphp",
+                "grav",
+                "installer",
+                "itop",
+                "joomla",
+                "known",
+                "kohana",
+                "laravel",
+                "lavalite",
+                "lithium",
+                "magento",
+                "majima",
+                "mako",
+                "mediawiki",
+                "miaoxing",
+                "modulework",
+                "modx",
+                "moodle",
+                "osclass",
+                "pantheon",
+                "phpbb",
+                "piwik",
+                "ppi",
+                "processwire",
+                "puppet",
+                "pxcms",
+                "reindex",
+                "roundcube",
+                "shopware",
+                "silverstripe",
+                "sydes",
+                "sylius",
+                "symfony",
+                "tastyigniter",
+                "typo3",
+                "wordpress",
+                "yawik",
+                "zend",
+                "zikula"
+            ],
+            "support": {
+                "issues": "https://github.com/composer/installers/issues",
+                "source": "https://github.com/composer/installers/tree/v1.12.0"
+            },
+            "funding": [
+                {
+                    "url": "https://packagist.com",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/composer",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2021-09-13T08:19:44+00:00"
+        },
+        {
+            "name": "october/all",
+            "version": "v3.7.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/octoberrain/all.git",
+                "reference": "52fe1ff9b39601ae4207a545535a4bfc83b7bef1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/octoberrain/all/zipball/52fe1ff9b39601ae4207a545535a4bfc83b7bef1",
+                "reference": "52fe1ff9b39601ae4207a545535a4bfc83b7bef1",
+                "shasum": ""
+            },
+            "require": {
+                "october/backend": "3.7.*",
+                "october/cms": "3.7.*",
+                "october/editor": "3.7.*",
+                "october/media": "3.7.*",
+                "october/system": "3.7.*",
+                "october/tailor": "3.7.*"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "description": "All common modules for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "all",
+                "core",
+                "october",
+                "october cms"
+            ],
+            "support": {
+                "issues": "https://github.com/octoberrain/all/issues",
+                "source": "https://github.com/octoberrain/all/tree/v3.7.0"
+            },
+            "time": "2024-10-09T07:54:06+00:00"
+        },
+        {
+            "name": "october/backend",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/backend/october-backend-v3.7.16-62c0c1.zip",
+                "reference": "0a481e3476119141de4e20dff6fb390dd6325083",
+                "shasum": "59f7aa48371f72f7d6ea73f9519e92ddc7225f7e"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "Backend module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "backend",
+                "october",
+                "october cms"
+            ],
+            "time": "2026-02-25T04:39:48+00:00"
+        },
+        {
+            "name": "october/cms",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/cms/october-cms-v3.7.16-2dc367.zip",
+                "reference": "6629fe04915440614b0b99559e07e55b620fde4e",
+                "shasum": "0dc62ec49bc04c7ca888773bcf503b16927df2cc"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "CMS module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "cms",
+                "october",
+                "october cms"
+            ],
+            "time": "2026-03-03T20:24:56+00:00"
+        },
+        {
+            "name": "october/editor",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/editor/october-editor-v3.7.16-31012d.zip",
+                "reference": "2b4664ebec60c6f00c866673bb0c3a5f38517143",
+                "shasum": "da078824e5482faa608f4d2f573d37ebf952f1d0"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "Editor module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "editor",
+                "october",
+                "october cms"
+            ],
+            "time": "2024-10-13T22:20:09+00:00"
+        },
+        {
+            "name": "october/media",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/media/october-media-v3.7.16-d12c2d.zip",
+                "reference": "3c426ef35596d55c958ac4c6bc93b19e63bbe7e0",
+                "shasum": "1fb31fd815f8fa8e58c3f4f54d872dd6294f9904"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "Media module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "media",
+                "october",
+                "october cms"
+            ],
+            "time": "2026-02-12T07:29:34+00:00"
+        },
+        {
+            "name": "october/system",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/system/october-system-v3.7.16-470d7c.zip",
+                "reference": "3729c11c45bec7a8c22ae08def5db2f57fbb104b",
+                "shasum": "545f52bdf8bcbfdf9f00733445ff3f5233c4c814"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "System module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "october",
+                "october cms",
+                "system"
+            ],
+            "time": "2026-03-03T20:25:06+00:00"
+        },
+        {
+            "name": "october/tailor",
+            "version": "v3.7.16",
+            "dist": {
+                "type": "zip",
+                "url": "https://gateway.octobercms.com/composer/dist/october/tailor/october-tailor-v3.7.16-f425b9.zip",
+                "reference": "e5e2e486f4e0c21929249534bc7399d5ba82763c",
+                "shasum": "3cfe5b922d00488cd21748e45d9e9734f67ae69b"
+            },
+            "require": {
+                "composer/installers": "~1.0"
+            },
+            "type": "october-module",
+            "authors": [
+                {
+                    "name": "Alexey Bobkov",
+                    "email": "aleksey.bobkov@gmail.com"
+                },
+                {
+                    "name": "Samuel Georges",
+                    "email": "daftspunky@gmail.com"
+                }
+            ],
+            "description": "Tailor module for October CMS",
+            "homepage": "https://octobercms.com",
+            "keywords": [
+                "october",
+                "october cms",
+                "tailor"
+            ],
+            "time": "2026-03-03T20:24:56+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.2"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

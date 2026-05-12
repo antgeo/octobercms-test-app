@@ -1,0 +1,22 @@
+{
+    "name": "antgeo/octobercms-test-app",
+    "description": "Minimal OctoberCMS fixture app for E2E deploy testing",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "october/all": "~3.6"
+    },
+    "config": {
+        "preferred-install": "dist",
+        "allow-plugins": {
+            "composer/installers": true,
+            "october/installer": true
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://gateway.octobercms.com"
+        }
+    ]
+}
